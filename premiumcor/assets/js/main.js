@@ -214,14 +214,14 @@
     const clampedHigh = Math.max(clampedLow + 40, high);
 
     if (rangeEl) {
-      rangeEl.textContent = `R$ ${money(clampedLow)} – R$ ${money(clampedHigh)}`;
+      rangeEl.textContent = `R$ ${money(clampedLow)} a R$ ${money(clampedHigh)}`;
     }
     if (noteEl) {
-      noteEl.textContent = `Estimativa para ${rate.label} · ${idade} anos · base R$ ${money(valor)}. Não é proposta oficial.`;
+      noteEl.textContent = `Estimativa para ${rate.label}, ${idade} anos, base de R$ ${money(valor)}. Não é proposta oficial.`;
     }
 
     const msg = encodeURIComponent(
-      `Olá! Quero cotação Premiumcor.\nTipo: ${rate.label}\nIdade: ${idade}\nValor/capital: R$ ${money(valor)}\nFaixa estimada no site: R$ ${money(clampedLow)} – R$ ${money(clampedHigh)}/mês`
+      `Olá! Quero cotação Premiumcor.\nTipo: ${rate.label}\nIdade: ${idade}\nValor/capital: R$ ${money(valor)}\nFaixa estimada no site: R$ ${money(clampedLow)} a R$ ${money(clampedHigh)}/mês`
     );
     if (quoteWa) quoteWa.href = `https://wa.me/${WA}?text=${msg}`;
     resultBox?.removeAttribute("hidden");
@@ -243,9 +243,9 @@
     {
       q: "Você já tem alguma apólice ativa?",
       opts: [
-        { label: "Sim — quero revisar", tags: ["Revisão de franquia e exclusões", "Comparativo entre seguradoras"] },
-        { label: "Sim — mas está cara", tags: ["Busca de multi-produto com desconto", "Ajuste de perfil / CEP"] },
-        { label: "Não tenho ainda", tags: ["Diagnóstico do zero", "Cotação em 2–3 opções"] },
+        { label: "Sim, quero revisar", tags: ["Revisão de franquia e exclusões", "Comparativo entre seguradoras"] },
+        { label: "Sim, mas está cara", tags: ["Desconto para quem fecha mais de um seguro", "Ajuste de perfil / CEP"] },
+        { label: "Não tenho ainda", tags: ["Diagnóstico do zero", "Cotação com 2 ou 3 opções"] },
         { label: "Só plano de saúde", tags: ["Saúde / odonto complementar", "Pacote com vida ou auto"] },
       ],
     },
@@ -255,7 +255,7 @@
         { label: "Urgente (esta semana)", tags: ["Prioridade de cotação em 24h", "Documentação via WhatsApp"] },
         { label: "Neste mês", tags: ["Proposta em etapas", "Lembrete de renovação"] },
         { label: "Só pesquisando", tags: ["Checklist educativo", "Simulação sem compromisso"] },
-        { label: "Renovação próxima", tags: ["Alerta 45 dias antes", "Comparativo pré-renovação"] },
+        { label: "Renovação próxima", tags: ["Alerta 45 dias antes", "Comparativo antes da renovação"] },
       ],
     },
   ];
@@ -317,7 +317,7 @@
     }
 
     const summary = questions
-      .map((q, i) => `${i + 1}. ${q.q} → ${q.opts[answers[i]]?.label || "—"}`)
+      .map((q, i) => `${i + 1}. ${q.q} → ${q.opts[answers[i]]?.label || "sem resposta"}`)
       .join("\n");
     const checklist = list.map((t) => `• ${t}`).join("\n");
     const msg = encodeURIComponent(

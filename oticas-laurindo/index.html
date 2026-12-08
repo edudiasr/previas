@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Óticas Laurindo Iririú — Shopping Tuiuti, Joinville</title>
+  <title>Óticas Laurindo Iririú, Shopping Tuiuti, Joinville</title>
   <meta name="description" content="Óticas Laurindo no Shopping Tuiuti, Iririú, Joinville. Óculos de grau, solar e lentes com preço justo. Nota 4,9 no Google." />
   <meta name="author" content="Óticas Laurindo" />
-  <meta property="og:title" content="Óticas Laurindo — Iririú, Joinville" />
+  <meta property="og:title" content="Óticas Laurindo, Iririú, Joinville" />
   <meta property="og:description" content="Óculos de grau, solar e lentes com preço justo. Fale pelo WhatsApp." />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:type" content="website" />
@@ -25,10 +25,19 @@
       font:500 12px/1.3 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-decoration:none;
       box-shadow:0 4px 14px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
     .demo-badge b{color:#7ee2a8;font-weight:600}
+
+    .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+    .gal figure{margin:0;overflow:hidden;border-radius:14px;aspect-ratio:4/3;background:#111}
+    .gal figure:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+    .gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+    .gal figure:hover img{transform:scale(1.04)}
+    @media (max-width:700px){.gal{grid-template-columns:1fr 1fr;gap:8px}
+      .gal figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
+      .gal figure:nth-child(6){display:none}}
   </style>
 </head>
 <body>
-  <a class="demo-badge" href="https://edudiasr.github.io/portfolio-web/" target="_blank" rel="noopener"><b>Prévia</b> feita por Eduardo Dias · não é o site oficial</a>
+  <a class="demo-badge" href="https://edudiasr.github.io/portfolio-web/" target="_blank" rel="noopener"><b>Prévia</b> feita por Eduardo Dias, não é o site oficial</a>
   <div class="cursor" id="cursor" aria-hidden="true"></div>
   <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
 
@@ -99,10 +108,10 @@
       </div>
 
       <div class="container hero__content">
-        <p class="hero__brand reveal">Óticas Laurindo · Iririú</p>
-        <h1 class="hero__title reveal">Clareza que<br />define o olhar.</h1>
+        <p class="hero__brand reveal">Óticas Laurindo Iririú</p>
+        <h1 class="hero__title reveal">Qualidade e<br />preço justo.</h1>
         <p class="hero__text reveal">
-          No Shopping Tuiuti, no Iririú — óculos de grau, solar e lentes de qualidade, com preço justo e atendimento nota 10.
+          No Shopping Tuiuti, no Iririú. Óculos de grau, solar e lentes de qualidade, com preço justo e atendimento nota 10.
         </p>
         <div class="hero__actions reveal">
           <a
@@ -119,18 +128,18 @@
     <!-- MARQUEE -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
-        <span>Óculos de grau</span><span>·</span>
-        <span>Solar UV400</span><span>·</span>
-        <span>Lentes premium</span><span>·</span>
-        <span>Exame de vista</span><span>·</span>
-        <span>Ajuste fino</span><span>·</span>
-        <span>Shopping Tuiuti</span><span>·</span>
-        <span>Óculos de grau</span><span>·</span>
-        <span>Solar UV400</span><span>·</span>
-        <span>Lentes premium</span><span>·</span>
-        <span>Exame de vista</span><span>·</span>
-        <span>Ajuste fino</span><span>·</span>
-        <span>Shopping Tuiuti</span><span>·</span>
+        <span>Óculos de grau</span>
+        <span>Solar UV400</span>
+        <span>Lentes premium</span>
+        <span>Exame de vista</span>
+        <span>Ajuste fino</span>
+        <span>Shopping Tuiuti</span>
+        <span>Óculos de grau</span>
+        <span>Solar UV400</span>
+        <span>Lentes premium</span>
+        <span>Exame de vista</span>
+        <span>Ajuste fino</span>
+        <span>Shopping Tuiuti</span>
       </div>
     </div>
 
@@ -139,11 +148,11 @@
       <div class="container sobre">
         <div class="sobre__copy reveal">
           <span class="eyebrow">A ótica</span>
-          <h2 class="title">Luz, foco e <em>precisão.</em></h2>
+          <h2 class="title">A ótica do <em>Iririú.</em></h2>
           <p>
             Na Laurindo a gente ajuda você a escolher a armação com calma, monta suas lentes
-            com cuidado e entrega rápido — com preço que cabe no bolso e atendimento que
-            faz os clientes voltarem.
+            com cuidado e entrega rápido. Tudo com preço que cabe no bolso e um atendimento que
+            faz o cliente voltar.
           </p>
           <ul class="checklist">
             <li>Exame de vista com acompanhamento óptico</li>
@@ -163,13 +172,23 @@
           </article>
           <article class="stat-tile tilt" data-tilt>
             <strong>Tuiuti</strong>
-            <span>Shopping · Iririú</span>
+            <span>Shopping do Iririú</span>
           </article>
           <article class="stat-tile tilt" data-tilt>
             <strong>Rápido</strong>
             <span>óculos prontos sem demora</span>
           </article>
         </div>
+      </div>
+      <div class="container">
+          <div class="gal reveal">
+            <figure><img src="assets/img/foto-1.jpg" alt="Fachada da Óticas Laurindo no Shopping Tuiuti" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-2.jpg" alt="Interior da loja" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-3.jpg" alt="Entrada da loja" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-4.jpg" alt="Óculos entregue com estojo e brinde" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-5.jpg" alt="Kit de entrega da Óticas Laurindo" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-6.jpg" alt="Armação tartaruga" loading="lazy" /></figure>
+          </div>
       </div>
     </section>
 
@@ -238,7 +257,7 @@
           <article class="service tilt reveal" data-tilt data-cat="grau">
             <span class="service__icon" aria-hidden="true">◇</span>
             <h3>Armações design</h3>
-            <p>Curadoria de aros em acetato, metal e titanium — do clássico ao minimal.</p>
+            <p>Aros em acetato, metal e titânio, dos clássicos aos mais modernos.</p>
             <a
               class="service__link"
               href="https://wa.me/5547988945195?text=Ol%C3%A1!%20Quero%20conhecer%20arma%C3%A7%C3%B5es%20design%20na%20%C3%93ticas%20Laurindo."
@@ -259,8 +278,8 @@
           </article>
           <article class="service tilt reveal" data-tilt data-cat="solar">
             <span class="service__icon" aria-hidden="true">◐</span>
-            <h3>Clip-on magnético</h3>
-            <p>Solução prática: grau + solar em um só conjunto com encaixe magnético.</p>
+            <h3>Clipe solar magnético</h3>
+            <p>Solução prática: grau e solar no mesmo óculos com encaixe magnético.</p>
             <a
               class="service__link"
               href="https://wa.me/5547988945195?text=Ol%C3%A1!%20Quero%20saber%20sobre%20clip-on%20magn%C3%A9tico%20na%20%C3%93ticas%20Laurindo."
@@ -270,7 +289,7 @@
           </article>
           <article class="service tilt reveal" data-tilt data-cat="exame">
             <span class="service__icon" aria-hidden="true">▣</span>
-            <h3>Ajuste & manutenção</h3>
+            <h3>Ajuste e manutenção</h3>
             <p>Alinhamento de hastes, limpeza ultrassônica e troca de plaquetas.</p>
             <a
               class="service__link"
@@ -289,7 +308,7 @@
         <div class="section__head reveal">
           <span class="eyebrow">Provador virtual</span>
           <h2 class="title">Escolha o <em>estilo do aro.</em></h2>
-          <p class="section__lead">Selecione o formato, veja o preview e envie a preferência pelo WhatsApp.</p>
+          <p class="section__lead">Selecione o formato, veja como fica e envie a preferência pelo WhatsApp.</p>
         </div>
 
         <div class="tryon reveal">
@@ -343,7 +362,7 @@
             </fieldset>
 
             <p class="tryon__hint" id="frame-hint">
-              Armação redonda em prata — equilíbrio clássico e leve.
+              Armação redonda em prata, clássica e leve.
             </p>
 
             <a
@@ -362,22 +381,22 @@
     <section class="section section--alt" id="depoimentos">
       <div class="container">
         <div class="section__head reveal">
-          <span class="eyebrow">4,9 no Google · 227 avaliações</span>
-          <h2 class="title">Quem enxerga <em>melhor.</em></h2>
+          <span class="eyebrow">4,9 no Google, 227 avaliações</span>
+          <h2 class="title">O que os clientes <em>dizem.</em></h2>
         </div>
 
         <div class="testimonials">
           <blockquote class="quote tilt reveal" data-tilt>
             <p>“Ótimo atendimento, as meninas são maravilhosas! Sem contar que meu óculos ficou pronto super rápido. Recomendo!”</p>
-            <footer>— Karoline P. · Google</footer>
+            <footer>Karoline P., no Google</footer>
           </blockquote>
           <blockquote class="quote tilt reveal" data-tilt>
             <p>“Excelente atendimento, com óculos de qualidade por um preço justo. Segunda compra e voltarei mais vezes.”</p>
-            <footer>— Jenifer B. · Google</footer>
+            <footer>Jenifer B., no Google</footer>
           </blockquote>
           <blockquote class="quote tilt reveal" data-tilt>
             <p>“Foram feitos 2 óculos de grau, o atendimento foi excelente. O primeiro deu um problema e foi substituído sem problema. Recomendo!”</p>
-            <footer>— Carlos P. · Google</footer>
+            <footer>Carlos P., no Google</footer>
           </blockquote>
         </div>
       </div>
@@ -394,9 +413,9 @@
             A equipe confirma o horário com você.
           </p>
           <ul class="checklist">
-            <li>Duração média: 30–40 minutos</li>
+            <li>Duração média: 30 a 40 minutos</li>
             <li>Leve sua receita anterior, se tiver</li>
-            <li>Shopping Tuiuti · R. Guaíra, 595 · Loja 03</li>
+            <li>Shopping Tuiuti, R. Guaíra, 595, loja 03</li>
           </ul>
         </div>
 
@@ -463,15 +482,15 @@
           </details>
           <details class="acc">
             <summary>Qual a diferença entre antirreflexo e blue light?</summary>
-            <p>Antirreflexo reduz reflexos e melhora contraste. Blue light filtra parte da luz azul de telas — podem ser combinados.</p>
+            <p>Antirreflexo reduz reflexos e melhora contraste. Blue light filtra parte da luz azul das telas. Dá para combinar os dois.</p>
           </details>
           <details class="acc">
             <summary>Fazem ajuste e manutenção?</summary>
-            <p>Sim. Alinhamos hastes, trocamos plaquetas e realizamos limpeza — agende pelo WhatsApp.</p>
+            <p>Sim. Alinhamos hastes, trocamos plaquetas e fazemos limpeza. É só chamar no WhatsApp.</p>
           </details>
           <details class="acc">
             <summary>Onde fica a Óticas Laurindo?</summary>
-            <p>No Shopping Tuiuti: R. Guaíra, 595, loja 03 — Iririú, Joinville. Seg a Sex, das 9h às 18h30.</p>
+            <p>No Shopping Tuiuti: R. Guaíra, 595, loja 03, Iririú, Joinville. de segunda a sexta, das 9h às 18h30.</p>
           </details>
         </div>
       </div>
@@ -482,7 +501,7 @@
       <div class="container contato reveal">
         <div class="contato__card">
           <span class="eyebrow">Contato</span>
-          <h2 class="title">Vamos <em>ajustar o foco.</em></h2>
+          <h2 class="title">Fale com a <em>Laurindo.</em></h2>
           <p>Fale com a equipe da Laurindo pelo WhatsApp ou passe na loja.</p>
 
           <ul class="contato__list">
@@ -492,11 +511,11 @@
             </li>
             <li>
               <strong>Endereço</strong>
-              <span>R. Guaíra, 595 · Loja 03 · Shopping Tuiuti<br />Iririú · Joinville — SC</span>
+              <span>R. Guaíra, 595, loja 03<br />Shopping Tuiuti, Iririú<br />Joinville, SC</span>
             </li>
             <li>
               <strong>Horário</strong>
-              <span>Seg a Sex · 09h–18h30</span>
+              <span>Segunda a sexta, das 9h às 18h30</span>
             </li>
           </ul>
 
@@ -520,7 +539,7 @@
         <span class="logo__mark" aria-hidden="true"></span>
         <span class="logo__text">Óticas<em>Laurindo</em></span>
       </a>
-      <p>© <span id="year"></span> Óticas Laurindo · Iririú · Joinville, SC</p>
+      <p>© <span id="year"></span> Óticas Laurindo, Iririú, Joinville/SC</p>
     </div>
   </footer>
 

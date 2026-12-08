@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Premiumcor — Corretora de Seguros e Planos de Saúde em Joinville</title>
+  <title>Premiumcor, Corretora de Seguros e Planos de Saúde em Joinville</title>
   <meta name="description" content="Premiumcor, corretora de seguros e planos de saúde no Centro de Joinville. Nota 5,0 no Google com 188 avaliações." />
   <meta name="author" content="Premiumcor" />
-  <meta property="og:title" content="Premiumcor — Joinville" />
+  <meta property="og:title" content="Premiumcor, Joinville" />
   <meta property="og:description" content="Planos de saúde e seguros com atendimento de verdade." />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:type" content="website" />
@@ -25,10 +25,19 @@
       font:500 12px/1.3 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-decoration:none;
       box-shadow:0 4px 14px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
     .demo-badge b{color:#7ee2a8;font-weight:600}
+
+    .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+    .gal figure{margin:0;overflow:hidden;border-radius:14px;aspect-ratio:4/3;background:#111}
+    .gal figure:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+    .gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+    .gal figure:hover img{transform:scale(1.04)}
+    @media (max-width:700px){.gal{grid-template-columns:1fr 1fr;gap:8px}
+      .gal figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
+      .gal figure:nth-child(6){display:none}}
   </style>
 </head>
 <body>
-  <a class="demo-badge" href="https://edudiasr.github.io/portfolio-web/" target="_blank" rel="noopener"><b>Prévia</b> feita por Eduardo Dias · não é o site oficial</a>
+  <a class="demo-badge" href="https://edudiasr.github.io/portfolio-web/" target="_blank" rel="noopener"><b>Prévia</b> feita por Eduardo Dias, não é o site oficial</a>
   <div class="preloader" id="preloader" aria-hidden="true">
     <div class="preloader__shield" aria-hidden="true">
       <svg viewBox="0 0 80 96" fill="none">
@@ -36,7 +45,7 @@
         <path class="preloader__cross" d="M40 28 V58 M26 43 H54" />
       </svg>
     </div>
-    <p class="preloader__label">Ativando proteção…</p>
+    <p class="preloader__label">Premiumcor</p>
   </div>
 
   <div class="ambient" aria-hidden="true">
@@ -71,6 +80,7 @@
           <li><a href="#produtos" class="nav__link">Produtos</a></li>
           <li><a href="#cotacao" class="nav__link">Cotação</a></li>
           <li><a href="#quiz" class="nav__link">Diagnóstico</a></li>
+          <li><a href="#equipe" class="nav__link">Equipe</a></li>
           <li><a href="#contato" class="nav__link">Contato</a></li>
         </ul>
       </nav>
@@ -90,14 +100,14 @@
         <div class="hero__copy">
           <p class="hero__eyebrow reveal">
             <span class="pulse-dot"></span>
-            Joinville · SC · Seguros e planos de saúde
+            Seguros e planos de saúde em Joinville
           </p>
           <h1 class="hero__title reveal">
             Premiumcor<br />
-            <em>Seguros &amp; Saúde</em>
+            <em>Seguros e Saúde</em>
           </h1>
           <p class="hero__text reveal">
-            Plano de saúde, seguro de vida, auto e empresa — com atendimento atencioso
+            Plano de saúde, seguro de vida, auto e empresa. Atendimento atencioso
             na contratação e também depois dela.
           </p>
           <div class="hero__actions reveal">
@@ -130,7 +140,7 @@
               </svg>
             </div>
             <div class="aegis-panel__meta">
-              <span class="aegis-panel__badge"><i></i> Camada ativa</span>
+              <span class="aegis-panel__badge"><i></i> Premiumcor</span>
               <ul>
                 <li><span>Cobertura</span><strong>Personalizada</strong></li>
                 <li><span>Nota no Google</span><strong>5,0 ★</strong></li>
@@ -153,8 +163,8 @@
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow">Produtos</p>
-          <h2>Proteção filtrada pelo que você precisa</h2>
-          <p class="section-head__text">Compare linhas, coberturas e foque no risco certo — sem tabela genérica.</p>
+          <h2>Seguros e planos para cada momento</h2>
+          <p class="section-head__text">Veja as opções e fale com a gente sobre o que faz sentido para você.</p>
         </header>
 
         <div class="filters reveal" role="tablist" aria-label="Filtrar produtos">
@@ -169,7 +179,7 @@
         <div class="products__grid" id="products-grid">
           <article class="product-card reveal tilt" data-tilt data-cat="saude">
             <div class="product-card__icon" aria-hidden="true"><span class="ico ico--saude"></span></div>
-            <h3>Saúde &amp; Odontológico</h3>
+            <h3>Saúde e odontológico</h3>
             <p>Planos individuais, familiares e empresariais com rede na região de Joinville.</p>
             <ul>
               <li>Coparticipação opcional</li>
@@ -194,7 +204,7 @@
           <article class="product-card reveal tilt" data-tilt data-cat="vida">
             <div class="product-card__icon" aria-hidden="true"><span class="ico ico--vida"></span></div>
             <h3>Seguro de Vida</h3>
-            <p>Proteção financeira para quem depende de você — com opções de invalidez e assistência funeral.</p>
+            <p>Proteção financeira para quem depende de você, com opções de invalidez e assistência funeral.</p>
             <ul>
               <li>Indenização sob medida</li>
               <li>Capital por perfil</li>
@@ -208,8 +218,8 @@
             <h3>Residencial</h3>
             <p>Incêndio, roubo, danos elétricos e responsabilidade civil do condomínio ou casa.</p>
             <ul>
-              <li>Conteúdo + estrutura</li>
-              <li>Vendaval / granizo</li>
+              <li>Conteúdo e estrutura</li>
+              <li>Vendaval e granizo</li>
               <li>Assistência doméstica</li>
             </ul>
             <a class="link-wa" href="https://wa.me/554735110888?text=Ol%C3%A1!%20Quero%20cota%C3%A7%C3%A3o%20de%20Seguro%20Residencial." target="_blank" rel="noopener">Pedir cotação →</a>
@@ -218,9 +228,9 @@
           <article class="product-card reveal tilt" data-tilt data-cat="empresarial">
             <div class="product-card__icon" aria-hidden="true"><span class="ico ico--biz"></span></div>
             <h3>Empresarial</h3>
-            <p>Patrimônio, interrupção de negócios e RC — para comércio, serviços e indústria leve.</p>
+            <p>Patrimônio, parada do negócio e responsabilidade civil para comércio, serviços e indústria.</p>
             <ul>
-              <li>Incêndio / lucros cessantes</li>
+              <li>Incêndio e lucros cessantes</li>
               <li>Equipamentos</li>
               <li>RC profissional</li>
             </ul>
@@ -231,9 +241,9 @@
           <article class="product-card reveal tilt" data-tilt data-cat="auto vida">
             <div class="product-card__icon" aria-hidden="true"><span class="ico ico--pack"></span></div>
             <h3>Pacote Família</h3>
-            <p>Auto + vida em uma proposta coordenada — desconto por multi-produto e um único atendimento.</p>
+            <p>Auto e vida juntos, com desconto e um só atendimento.</p>
             <ul>
-              <li>Bundling inteligente</li>
+              <li>Desconto no pacote</li>
               <li>Revisão anual</li>
               <li>Prioridade no sinistro</li>
             </ul>
@@ -248,7 +258,7 @@
         <header class="section-head reveal">
           <p class="eyebrow">Simulador</p>
           <h2>Estime a faixa da sua cotação</h2>
-          <p class="section-head__text">Valores ilustrativos para orientar a conversa — a proposta final vem das seguradoras.</p>
+          <p class="section-head__text">Valores só para ter uma ideia. A proposta final vem das seguradoras.</p>
         </header>
 
         <div class="quote__panel reveal">
@@ -278,7 +288,7 @@
 
           <div class="quote__result" id="quote-result" hidden>
             <p class="quote__label">Faixa estimada mensal</p>
-            <p class="quote__range" id="quote-range">—</p>
+            <p class="quote__range" id="quote-range"></p>
             <p class="quote__note" id="quote-note"></p>
             <a class="btn btn--ghost magnetic" id="quote-wa" href="#" target="_blank" rel="noopener">Solicitar cotação no WhatsApp</a>
           </div>
@@ -314,24 +324,42 @@
       </div>
     </section>
 
+    <section class="products" id="equipe">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Quem atende você</p>
+          <h2>A equipe da Premiumcor</h2>
+          <p class="section-head__text">Atendimento de gente de verdade, no Centro de Joinville.</p>
+        </header>
+          <div class="gal reveal">
+            <figure><img src="assets/img/foto-1.jpg" alt="Equipe da Premiumcor" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-2.jpg" alt="Escritório da Premiumcor" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-3.jpg" alt="Planos de saúde com atendimento de confiança" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-4.jpg" alt="Seguros para cada fase da vida" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-5.jpg" alt="Coparticipação no plano de saúde" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-6.jpg" alt="Logo da Premiumcor" loading="lazy" /></figure>
+          </div>
+      </div>
+    </section>
+
     <section class="trust" id="depoimentos">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">5,0 no Google · 188 avaliações</p>
+          <p class="eyebrow">5,0 no Google, 188 avaliações</p>
           <h2>O que os clientes dizem no Google</h2>
         </header>
         <div class="testimonials">
           <blockquote class="testimonial reveal tilt" data-tilt>
             <p>“Fui muito bem atendida durante todo o processo de contratação do meu plano de saúde. Extremamente atenciosa, paciente e prestativa.”</p>
-            <footer>— Eduarda C. · Google</footer>
+            <footer>Eduarda C., no Google</footer>
           </blockquote>
           <blockquote class="testimonial reveal tilt" data-tilt>
             <p>“O diferencial é que não é só na contratação que ela presta um bom atendimento, ela também auxilia e direciona no pós.”</p>
-            <footer>— Aline S. · Google</footer>
+            <footer>Aline S., no Google</footer>
           </blockquote>
           <blockquote class="testimonial reveal tilt" data-tilt>
             <p>“Ótimo atendimento, profissionalismo, agilidade, tudo muito bem explicado. Cuidando desde o início até cada detalhe.”</p>
-            <footer>— Deivis F. · Google</footer>
+            <footer>Deivis F., no Google</footer>
           </blockquote>
         </div>
       </div>
@@ -346,7 +374,7 @@
         <div class="faq__list reveal">
           <details class="faq__item" open>
             <summary>Vocês trabalham com quais seguradoras?</summary>
-            <p>Parceiros nacionais e regionais — comparamos propostas para o seu perfil, sem amarrar a uma única marca.</p>
+            <p>Trabalhamos com várias seguradoras e comparamos as propostas para o seu perfil.</p>
           </details>
           <details class="faq__item">
             <summary>A cotação do site é o valor final?</summary>
@@ -358,7 +386,7 @@
           </details>
           <details class="faq__item">
             <summary>Como funciona o sinistro?</summary>
-            <p>Você avisa pelo WhatsApp; orientamos abertura, documentos e prazos junto à seguradora até a indenização ou reparo.</p>
+            <p>Você avisa pelo WhatsApp e a gente orienta a abertura, documentos e prazos junto à seguradora até a indenização ou reparo.</p>
           </details>
         </div>
       </div>
@@ -369,7 +397,7 @@
         <div class="contact__info reveal">
           <p class="eyebrow">Contato</p>
           <h2>Fale com a Premiumcor</h2>
-          <p>R. do Príncipe, 750 · Centro · Joinville/SC</p>
+          <p>R. do Príncipe, 750, Centro, Joinville/SC</p>
           <ul class="contact__list">
             <li>
               <span>Telefone / WhatsApp</span>
@@ -377,11 +405,11 @@
             </li>
             <li>
               <span>Endereço</span>
-              <span>R. do Príncipe, 750 · Centro · Joinville — SC</span>
+              <span>R. do Príncipe, 750, Centro, Joinville/SC</span>
             </li>
             <li>
               <span>Horário</span>
-              <span>Seg a Sex · 08h30–18h</span>
+              <span>Segunda a sexta, das 8h30 às 18h</span>
             </li>
           </ul>
         </div>
@@ -415,8 +443,8 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <p>© <span id="year"></span> Premiumcor · Corretora de Seguros e Planos de Saúde · Joinville, SC</p>
-      <p class="footer__note">R. do Príncipe, 750 · Centro · (47) 3511-0888</p>
+      <p>© <span id="year"></span> Premiumcor Corretora de Seguros e Planos de Saúde, Joinville/SC</p>
+      <p class="footer__note">R. do Príncipe, 750, Centro, (47) 3511-0888</p>
     </div>
   </footer>
 

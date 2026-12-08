@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Santos &amp; Salles Advogados Associados — Joinville, SC</title>
+  <title>Santos &amp; Salles Advogados Associados, Joinville/SC</title>
   <meta name="description" content="Santos &amp; Salles Advogados Associados: escritório de advocacia no Centro de Joinville, SC. Nota 5,0 no Google com 267 avaliações." />
   <meta name="author" content="Santos &amp; Salles Advogados Associados" />
-  <meta property="og:title" content="Santos &amp; Salles Advogados — Joinville" />
+  <meta property="og:title" content="Santos &amp; Salles Advogados, Joinville" />
   <meta property="og:description" content="Advocacia estratégica com clareza, discrição e resultado." />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:type" content="website" />
@@ -25,10 +25,19 @@
       font:500 12px/1.3 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-decoration:none;
       box-shadow:0 4px 14px rgba(0,0,0,.25);backdrop-filter:blur(6px)}
     .demo-badge b{color:#7ee2a8;font-weight:600}
+
+    .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+    .gal figure{margin:0;overflow:hidden;border-radius:14px;aspect-ratio:4/3;background:#111}
+    .gal figure:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+    .gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+    .gal figure:hover img{transform:scale(1.04)}
+    @media (max-width:700px){.gal{grid-template-columns:1fr 1fr;gap:8px}
+      .gal figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
+      .gal figure:nth-child(6){display:none}}
   </style>
 </head>
 <body>
-  <a class="demo-badge" href="https://edudiasr.github.io/portfolio-web/" target="_blank" rel="noopener"><b>Prévia</b> feita por Eduardo Dias · não é o site oficial</a>
+  <a class="demo-badge" href="https://edudiasr.github.io/portfolio-web/" target="_blank" rel="noopener"><b>Prévia</b> feita por Eduardo Dias, não é o site oficial</a>
   <div class="preloader" id="preloader" aria-hidden="true">
     <span class="preloader__mark">S</span>
     <span class="preloader__name">Santos &amp; Salles</span>
@@ -67,14 +76,14 @@
     <section class="hero" id="inicio">
       <div class="hero__frame" aria-hidden="true"></div>
       <div class="container hero__inner">
-        <p class="hero__eyebrow reveal">Centro de Joinville · SC · Advogados associados</p>
+        <p class="hero__eyebrow reveal">Advogados associados no Centro de Joinville</p>
         <h1 class="hero__title reveal">
-          Clareza jurídica.<br />
-          <em>Decisão segura.</em>
+          Advocacia com<br />
+          <em>atendimento de perto.</em>
         </h1>
         <p class="hero__text reveal">
           Atendimento humano e próximo para pessoas e empresas, do primeiro contato
-          ao fim do processo — com linguagem clara e atenção a cada detalhe.
+          ao fim do processo, com linguagem clara e atenção a cada detalhe.
         </p>
         <div class="hero__actions reveal">
           <a href="https://wa.me/554734230022?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta." class="btn btn--wine" target="_blank" rel="noopener">
@@ -103,28 +112,38 @@
       <div class="container about">
         <div class="about__copy reveal">
           <span class="tag">O escritório</span>
-          <h2 class="title">Discrição, método e <em>presença</em></h2>
+          <h2 class="title">Um escritório <em>perto de você</em></h2>
           <p>
             O Santos &amp; Salles atende no Centro de Joinville, no Edifício Princesa Izabel.
-            Cada caso começa com escuta, diagnóstico e estratégia — e o cliente acompanha
+            Cada caso começa com escuta, diagnóstico e estratégia, e o cliente acompanha
             tudo de perto, sem juridiquês.
           </p>
           <ul class="checks">
             <li>Consulta inicial com alinhamento de expectativas</li>
-            <li>Relatórios objetivos em linguagem acessível</li>
+            <li>Explicações claras em cada etapa</li>
             <li>Sigilo profissional e atendimento com hora marcada</li>
             <li>Atuação preventiva e contenciosa</li>
           </ul>
         </div>
         <aside class="about__panel reveal">
           <blockquote>
-            “O bom direito não intimida o cliente — ele o orienta.”
+            “Ótimo atendimento, profissionais competentes e ambiente organizado.”
           </blockquote>
           <div class="about__meta">
-            <strong>Centro de Joinville</strong>
-            <span>Santa Catarina · Brasil</span>
+            <strong>Avaliação no Google</strong>
+            <span>Ed. Princesa Izabel, sala 505</span>
           </div>
         </aside>
+      </div>
+      <div class="container">
+          <div class="gal reveal">
+            <figure><img src="assets/img/foto-1.jpg" alt="Recepção do escritório Santos e Salles" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-2.jpg" alt="Sala de reunião" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-3.jpg" alt="Balcão de atendimento com o logo do escritório" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-4.jpg" alt="Sala de atendimento" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-5.jpg" alt="Sala com vista para o Centro" loading="lazy" /></figure>
+            <figure><img src="assets/img/foto-6.jpg" alt="Mesa de trabalho" loading="lazy" /></figure>
+          </div>
       </div>
     </section>
 
@@ -165,7 +184,7 @@
             </article>
             <article class="areas__panel" id="panel-familia" data-panel="familia" hidden>
               <h3>Direito de família</h3>
-              <p>Divórcio, guarda, pensão e inventário com sensibilidade e firmeza técnica.</p>
+              <p>Divórcio, guarda, pensão e inventário com cuidado e firmeza.</p>
               <ul>
                 <li>Divórcio e partilha</li>
                 <li>Guarda e convivência</li>
@@ -222,7 +241,7 @@
             <span>02</span>
             <div>
               <h3>Estratégia</h3>
-              <p>Cenários, riscos, prazos e caminho recomendado — com transparência.</p>
+              <p>Explicamos cenários, riscos, prazos e o caminho recomendado.</p>
             </div>
           </li>
           <li class="timeline__item reveal">
@@ -246,21 +265,21 @@
     <section class="section section--alt" id="depoimentos">
       <div class="container">
         <div class="section__head reveal">
-          <span class="tag">5,0 no Google · 267 avaliações</span>
-          <h2 class="title">Confiança que se <em>comprova</em></h2>
+          <span class="tag">5,0 no Google, 267 avaliações</span>
+          <h2 class="title">O que os clientes <em>dizem</em></h2>
         </div>
         <div class="quotes">
           <blockquote class="quote reveal">
             <p>“Fui muito bem atendido do início ao fim do processo. Uma profissional extremamente competente, ética e ágil, que me trouxe total segurança.”</p>
-            <footer>— Edson P. · avaliação no Google</footer>
+            <footer>Edson P., no Google</footer>
           </blockquote>
           <blockquote class="quote reveal">
             <p>“Meu agradecimento a vocês, não apenas pelo excelente trabalho como advogados, mas principalmente pela forma humana e cuidadosa com que conduziram tudo.”</p>
-            <footer>— Jaqueline T. · avaliação no Google</footer>
+            <footer>Jaqueline T., no Google</footer>
           </blockquote>
           <blockquote class="quote reveal">
             <p>“Ótimo atendimento, atenção nos detalhes e foco nos objetivos do processo. Equipe especializada com vasta experiência.”</p>
-            <footer>— Julio V. · avaliação no Google</footer>
+            <footer>Julio V., no Google</footer>
           </blockquote>
         </div>
       </div>
@@ -279,7 +298,7 @@
           </details>
           <details class="faq-item reveal">
             <summary>Onde fica o escritório?<span></span></summary>
-            <p>R. Princesa Isabel, 225, sala 505 — Edifício Princesa Izabel, Centro de Joinville.</p>
+            <p>R. Princesa Isabel, 225, sala 505, Edifício Princesa Izabel, Centro de Joinville.</p>
           </details>
           <details class="faq-item reveal">
             <summary>Vocês fazem honorários fixos ou êxito?<span></span></summary>
@@ -315,11 +334,11 @@
             </li>
             <li>
               <strong>Endereço</strong>
-              <span>R. Princesa Isabel, 225 · Sala 505<br />Ed. Princesa Izabel · Centro<br />Joinville — SC</span>
+              <span>R. Princesa Isabel, 225, sala 505<br />Ed. Princesa Izabel, Centro<br />Joinville, SC</span>
             </li>
             <li>
               <strong>Horário</strong>
-              <span>Seg a Sex · 09h–18h</span>
+              <span>Segunda a sexta, das 9h às 18h</span>
             </li>
           </ul>
         </div>
@@ -369,7 +388,7 @@
         <span class="logo__mark">S</span>
         <span class="logo__text">Santos &amp; Salles<em>Advogados</em></span>
       </a>
-      <p>R. Princesa Isabel, 225 · Sala 505 · Centro · Joinville/SC</p>
+      <p>R. Princesa Isabel, 225, sala 505, Centro, Joinville/SC</p>
       <p>© <span id="year"></span> Santos &amp; Salles Advogados Associados</p>
     </div>
   </footer>

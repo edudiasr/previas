@@ -328,15 +328,15 @@ window.addEventListener("load", () => {
   const styles = {
     redondo: {
       label: "Estilo: Redondo",
-      hint: "Armação redonda — equilíbrio clássico e leve.",
+      hint: "Armação redonda|clássica e leve.",
     },
     quadrado: {
       label: "Estilo: Quadrado",
-      hint: "Armação quadrada — presença moderna e geometria limpa.",
+      hint: "Armação quadrada|moderna e marcante.",
     },
     aviador: {
       label: "Estilo: Aviador",
-      hint: "Aviador — silhueta icônica com ponte marcada.",
+      hint: "Aviador|o modelo clássico de ponte dupla.",
     },
   };
 
@@ -357,9 +357,9 @@ window.addEventListener("load", () => {
     frames.style.setProperty("--frame", color.css);
     if (label) label.textContent = meta.label;
     if (hint) {
-      const base = meta.hint.split("—")[0].trim();
-      const rest = meta.hint.split("—")[1]?.trim() || "";
-      hint.textContent = `${base} em ${color.name} — ${rest}`;
+      const base = meta.hint.split("|")[0].trim();
+      const rest = meta.hint.split("|")[1]?.trim() || "";
+      hint.textContent = `${base} em ${color.name}, ${rest}`;
     }
 
     const msg = `Olá! Tenho interesse em armação estilo ${style} (${color.name}) na Óticas Laurindo.`;
@@ -399,7 +399,7 @@ window.addEventListener("load", () => {
     const data = form.data.value;
     const periodo = form.periodo.value;
     const motivo = form.motivo.value;
-    const obs = form.obs.value.trim() || "—";
+    const obs = form.obs.value.trim() || "nenhuma";
 
     const dataFmt = data
       ? new Date(`${data}T12:00:00`).toLocaleDateString("pt-BR")
