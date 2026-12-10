@@ -334,3 +334,16 @@
   [fName, fNote].forEach((i) => i.addEventListener("input", renderBooking));
   renderBooking();
 })();
+
+/* aviso de prévia */
+(() => {
+  const n = document.getElementById("previewNotice");
+  const ok = document.getElementById("previewNoticeOk");
+  if (!n || !ok) return;
+  const close = () => { n.classList.add("is-hidden"); document.body.style.overflow = ""; };
+  document.body.style.overflow = "hidden";
+  ok.addEventListener("click", close);
+  n.addEventListener("click", e => { if (e.target === n) close(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+  ok.focus();
+})();
